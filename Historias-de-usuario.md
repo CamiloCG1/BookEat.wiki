@@ -1,1 +1,9 @@
-d
+| Código | Rol | Historia de Usuario | Criterios de Aceptación |
+| :---         |     :---      |          :--- |          :--- |
+| HU-001  | Cliente     | Como cliente, quiero registrarme en la aplicación para poder realizar reservas.    | 1. El registro debe permitir email nombres, apellidos, dirección, foto. 2. Se debe enviar un mensaje de confirmación.|
+| HU-002  | Cliente     | Como cliente, quiero iniciar sesión en la aplicación para acceder a mis reservas.    | 1. La autenticación debe ser segura. - Se deben mostrar errores en caso de credenciales incorrectas.|
+| HU-003  | Cliente     | Como cliente, quiero explorar los restaurantes disponibles para elegir el mejor.    | 1. Se deben mostrar fotos y descripciones. 2. Debe haber filtros de búsqueda.|
+| HU-004  | Cliente     | Como cliente, quiero reservar una mesa en un restaurante para asegurar mi lugar.   | 1. Se debe mostrar confirmación de reserva. 2. El sistema debe verificar disponibilidad.|
+| HU-005  | Cliente     | Como cliente, quiero dejar una reseña sobre mi experiencia para ayudar a otros usuarios.   | 1. Se debe permitir agregar calificación y comentario. 2. Las reseñas deben mostrarse en el perfil del restaurante.|
+| HU-006  | Dueño     | Como dueño de restaurante, quiero actualizar la información de mi negocio para mantenerlo atractivo.   | 1. Se deben poder editar la descripción e imágenes. - Los cambios deben guardarse correctamente.|
+| HU-007  | Administrador     | Como administrador, quiero revisar y moderar perfiles y opiniones para garantizar contenido adecuado.   | 1. Se debe permitir eliminar contenido inapropiado. 2. Se debe llevar un registro de moderaciones.|
