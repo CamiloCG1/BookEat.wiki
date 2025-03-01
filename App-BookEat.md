@@ -1,5 +1,8 @@
-Reserva de restaurantes: 
-Esta aplicación móvil permite a los usuarios descubrir, gestionar y reservar mesas en restaurantes de manera rápida y sencilla. Ofrece un amplio catálogo de establecimientos con información detallada, menús, reseñas de otros comensales y disponibilidad en tiempo real. Los usuarios pueden personalizar sus reservas según sus preferencias, ya sea por horario, tipo de cocina o ubicación, además de recibir notificaciones de confirmación y recordatorios. Mejorando la planificación y el disfrute de cada comida fuera de casa.
+Nuestra aplicación móvil revoluciona la manera en que los clientes reservan en restaurantes y negocios afiliados. Los usuarios pueden explorar una variedad de establecimientos, ver fotos de los espacios, reservar mesas con facilidad y compartir sus opiniones sobre sus experiencias. Los dueños de restaurantes pueden gestionar su perfil, actualizar la descripción de su negocio y añadir imágenes atractivas para atraer más clientes. Además, un administrador supervisa todos los perfiles para garantizar la calidad del servicio.
+
+Anotación : Descubre, reserva y disfruta con solo unos pocos clics. Haz que cada salida sea una experiencia única
+
+
 
 | Integrantes | Correo | Rol |
 | :---         |     :---      |          :--- |
