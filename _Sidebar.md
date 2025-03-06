@@ -3,4 +3,6 @@
 * [Enunciado del proyecto](https://github.com/acastiblancoo/BookEat/wiki)
 
 **Análisis**
+* [Requerimientos](https://github.com/acastiblancoo/BookEat/wiki/Requerimientos)
 * [Casos de uso](https://github.com/acastiblancoo/BookEat/wiki/Casos-de-uso)
+* [Historias de usuario]
