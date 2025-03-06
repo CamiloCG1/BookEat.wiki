@@ -1,3 +1,3 @@
 *Modelo Conceptual*
 
-* [[Installation]]
+* [Casos de uso](https://github.com/acastiblancoo/BookEat/wiki/Casos-de-uso)
