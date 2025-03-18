@@ -7,6 +7,5 @@ Anotación : Descubre, reserva y disfruta con solo unos pocos clics. Haz que cad
 | Integrantes | Correo | Rol |
 | :---         |     :---      |          :--- |
 | STIVEN FERNANDO BAQUERO HERRERA   | sbaqueroh1@ucentral.edu.co     | Desarrollador    |
-| ALEXANDER CASTIBLANCO ORTIZ     | acastiblancoo@ucentral.edu.co       | Desarrollador      |
 | ANDRES CAMILO CUELLAR GONZALEZ     | acuellarg2@ucentral.edu.co     | Desarrollador     |
 | Vinni    | vinni9@gmail.com   | Asesor     |
