@@ -2,7 +2,7 @@
 
 | **Código** | **Historia de Usuario**                                                                                                         | **PHU** | **Plataforma**      | **Desarrollador**   |
 |------------|----------------------------------------------------------------------------------------------------------------------------------|--------|---------------------|----------------------|
-| HU-004     | Como cliente, quiero reservar una mesa en un restaurante para asegurar mi lugar.                                                | L      | Móvil/Front-End     | Camilo Cuellar       |
+| HU-006     | Como cliente, quiero reservar una mesa desde la app seleccionando fecha, hora y número de personas, para asegurar mi lugar.                                                | L      | Móvil/Front-End     | Camilo Cuellar       |
 
 ## 🛠️ Actividades
 
