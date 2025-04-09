@@ -8,4 +8,4 @@ Anotación : Descubre, reserva y disfruta con solo unos pocos clics. Haz que cad
 | :---         |     :---      |          :--- |
 | STIVEN FERNANDO BAQUERO HERRERA   | sbaqueroh1@ucentral.edu.co     | Desarrollador    |
 | ANDRES CAMILO CUELLAR GONZALEZ     | acuellarg2@ucentral.edu.co     | Desarrollador     |
-| Vinni    | vinni9@gmail.com   | Asesor     |
+
