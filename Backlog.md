@@ -1,3 +1,19 @@
+## 🎯 Historia de Usuario Pivote: HU-004
+
+| HU-004     | Como cliente, quiero reservar una mesa en un restaurante para asegurar mi lugar.                                                                       | L         | Móvil/Front-End                | Camilo Cuellar         |
+
+## 🛠️ Actividades
+
+| **ID** | **Descripción**                                         | **Estimación de horas** |
+|--------|----------------------------------------------------------|--------------------------|
+| 1      | Desarrollo de las interfaces de reserva (UI)             | 5                        |
+| 2      | Exponer endpoints correspondientes en el backend         | 3                        |
+| 3      | Desarrollo de lógica de gestión de reservas              | 7                        |
+| 4      | Implementación de persistencia con la base de datos      | 4                        |
+| 5      | Pruebas unitarias y de integración                       | 5                        |
+|        | **Total estimado**                                       | **24 horas**             |
+
+
 | **Código** | **Historia de Usuario**                                                                                                                                  | **PHU**  | **Plataforma**       | **Desarrollador**   |
 |------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|----------|----------------------|---------------------|
 | HU-001     | Como cliente, quiero registrarme en la aplicación para poder realizar reservas.                                                                        | M         | Móvil/Front-End      | Camilo Cuellar          |
