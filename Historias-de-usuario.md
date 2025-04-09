@@ -1,15 +1,18 @@
 # 📱 Historias de Usuario - Aplicación Móvil Reservas
 
-| Código   | Nombre                                 | Descripción                                                                                                                                              | Responsable   |
-|----------|----------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
-| HU-M01   | Registro de usuario                    | Como cliente, quiero registrarme desde la app móvil proporcionando mis datos personales, para poder realizar reservas de manera rápida y segura.         | Desarrollador |
-| HU-M02   | Inicio de sesión                       | Como cliente, quiero iniciar sesión en la aplicación móvil con mis credenciales para acceder a mi perfil y gestionar mis reservas.                      | Desarrollador |
-| HU-M03   | Exploración de restaurantes            | Como cliente, quiero explorar desde la app los restaurantes disponibles con filtros por tipo de comida, calificación y ubicación.                       | UX / Desarrollador |
-| HU-M04   | Visualización de imágenes              | Como cliente, quiero ver imágenes del restaurante, platos y ambiente desde mi celular para tomar mejores decisiones antes de reservar.                   | Desarrollador |
-| HU-M05   | Mapa de restaurantes                   | Como cliente, quiero ver la ubicación de los restaurantes en un mapa interactivo dentro de la app, para encontrar fácilmente opciones cercanas.          | Desarrollador |
-| HU-M06   | Reserva de mesa                        | Como cliente, quiero reservar una mesa desde la app seleccionando fecha, hora y número de personas, para asegurar mi lugar.                              | Desarrollador |
-| HU-M07   | Recepción de notificaciones            | Como cliente, quiero recibir notificaciones push sobre confirmaciones, cancelaciones o recordatorios de reservas, para estar siempre informado.         | Desarrollador |
-| HU-M08   | Calificación y reseña                  | Como cliente, quiero calificar mi experiencia y dejar una reseña al finalizar mi visita, para ayudar a otros usuarios y dar retroalimentación.          | Desarrollador |
-| HU-M09   | Gestión de perfil del restaurante      | Como dueño de restaurante, quiero actualizar desde la app los datos clave de mi negocio (nombre, dirección, contacto), para mantenerlo actualizado.     | Desarrollador |
-| HU-M10   | Gestión de reservas (Dueño)            | Como dueño de restaurante, quiero ver, aceptar o rechazar reservas desde la app, para organizar mejor la disponibilidad de mesas.                       | Desarrollador |
-| HU-M11   | Autenticación múltiple                 | Como usuario, quiero poder iniciar sesión con diferentes métodos (correo, Google), para mayor comodidad y rapidez.                       | Desarrollador |
+| Código   | Nombre                       | Descripción                                                                                                                                     | Responsable        |
+|----------|------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|--------------------|
+| HU-M01   | Registro de usuario          | Como cliente, quiero registrarme desde la app móvil proporcionando mis datos personales, para poder realizar reservas de manera rápida y segura.| Desarrollador      |
+| HU-M02   | Inicio de sesión             | Como cliente, quiero iniciar sesión en la aplicación móvil con mis credenciales para acceder a mi perfil y gestionar mis reservas.              | Desarrollador      |
+| HU-M03   | Exploración de restaurantes  | Como cliente, quiero explorar desde la app los restaurantes disponibles con filtros por tipo de comida, calificación y ubicación.               | UX / Desarrollador |
+| HU-M04   | Visualización de imágenes    | Como cliente, quiero ver fotos del restaurante y de sus platos en la app para tener una mejor idea del ambiente antes de reservar.              | Desarrollador      |
+| HU-M05   | Reserva de mesa              | Como cliente, quiero reservar una mesa desde la app seleccionando fecha, hora y número de personas, para asegurar mi lugar.                     | Desarrollador      |
+| HU-M06   | Confirmación de reserva      | Como cliente, quiero recibir confirmación de mi reserva en la app para estar seguro de que fue procesada correctamente.                         | Desarrollador      |
+| HU-M07   | Calificación del servicio    | Como cliente, quiero calificar el restaurante con estrellas y dejar una reseña para ayudar a otros usuarios.                                    | Desarrollador      |
+| HU-M08   | Favoritos                    | Como cliente, quiero guardar restaurantes como favoritos para acceder a ellos rápidamente desde la app.                                         | Desarrollador      |
+| HU-M09   | Modificación de reserva      | Como cliente, quiero modificar o cancelar una reserva desde la app si mis planes cambian.                                                       | Desarrollador      |
+| HU-M10   | Horarios disponibles         | Como cliente, quiero ver los horarios disponibles del restaurante desde la app para reservar en el mejor momento.                               | Desarrollador      |
+| HU-M11   | Reseñas de otros usuarios    | Como cliente, quiero ver las reseñas de otros usuarios en la app para saber qué esperar antes de visitar el restaurante.                        | Desarrollador      |
+| HU-M12   | Tipos de cocina              | Como cliente, quiero ver qué tipo de cocina ofrece cada restaurante desde la app para elegir según mis preferencias.                            | Desarrollador      |
+| HU-M13   | Notificaciones y alertas     | Como cliente, quiero recibir notificaciones sobre reservas, recordatorios o promociones de restaurantes favoritos en la app.                    | Desarrollador      |
+| HU-M14   | Recomendaciones personalizadas | Como cliente, quiero recibir sugerencias en la app basadas en mis gustos y reservas anteriores para descubrir nuevos restaurantes.              | Desarrollador      |
