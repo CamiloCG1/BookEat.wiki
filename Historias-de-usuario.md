@@ -12,4 +12,4 @@
 | HU-M08   | Calificación y reseña                  | Como cliente, quiero calificar mi experiencia y dejar una reseña al finalizar mi visita, para ayudar a otros usuarios y dar retroalimentación.          | Desarrollador |
 | HU-M09   | Gestión de perfil del restaurante      | Como dueño de restaurante, quiero actualizar desde la app los datos clave de mi negocio (nombre, dirección, contacto), para mantenerlo actualizado.     | Desarrollador |
 | HU-M10   | Gestión de reservas (Dueño)            | Como dueño de restaurante, quiero ver, aceptar o rechazar reservas desde la app, para organizar mejor la disponibilidad de mesas.                       | Desarrollador |
-| HU-M11   | Autenticación múltiple                 | Como usuario, quiero poder iniciar sesión con diferentes métodos (correo, Google, redes sociales), para mayor comodidad y rapidez.                       | Desarrollador |
+| HU-M11   | Autenticación múltiple                 | Como usuario, quiero poder iniciar sesión con diferentes métodos (correo, Google), para mayor comodidad y rapidez.                       | Desarrollador |
