@@ -8,7 +8,7 @@ Nuestra aplicación móvil revoluciona la manera en que los clientes reservan en
 
 ---
 
-## ⭐ Características principales
+##  Características principales
 
 ### 👥 Para los usuarios:
 - 🔍 Explora una amplia variedad de restaurantes
