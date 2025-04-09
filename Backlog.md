@@ -1,9 +1,8 @@
 ## 🎯 Historia de Usuario Pivote: HU-004
 
-| **Código** | **Historia de Usuario**                                                                                                                                  | **PHU**  | **Plataforma**       | **Desarrollador**   |
-|------------|---------------------------------------------------------------------------------------------------------
-------------------------------------------------|----------|----------------------|---------------------|
-| HU-004     | Como cliente, quiero reservar una mesa en un restaurante para asegurar mi lugar.                                                                       | L         | Móvil/Front-End                | Camilo Cuellar         |
+| **Código** | **Historia de Usuario**                                                                                                         | **PHU** | **Plataforma**      | **Desarrollador**   |
+|------------|----------------------------------------------------------------------------------------------------------------------------------|--------|---------------------|----------------------|
+| HU-004     | Como cliente, quiero reservar una mesa en un restaurante para asegurar mi lugar.                                                | L      | Móvil/Front-End     | Camilo Cuellar       |
 
 ## 🛠️ Actividades
 
