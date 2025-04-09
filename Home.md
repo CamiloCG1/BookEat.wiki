@@ -30,6 +30,8 @@ Nuestra aplicación móvil revoluciona la manera en que los clientes reservan en
 
 
 
+
+
 | Integrantes | Correo | Rol |
 | :---         |     :---      |          :--- |
 | STIVEN FERNANDO BAQUERO HERRERA   | sbaqueroh1@ucentral.edu.co     | Desarrollador    |
