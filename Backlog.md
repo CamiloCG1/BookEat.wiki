@@ -16,6 +16,28 @@
 |        | **Total estimado**                                       | **24 horas**             |
 
 
+# Backlog MVP
+
+| **ID**     | **Título**                                              | **Complejidad** | **Horas** | **Sprint 1** | **Sprint 2** | **Sprint 3** | **Sprint 4** |
+|------------|----------------------------------------------------------|-----------------|-----------|--------------|--------------|--------------|--------------|
+| HU-M01     | Registro de usuario                                      | M               | 15        | X            |              |              |              |
+| HU-M02     | Inicio de sesión                                         | S               | 10        | X            |              |              |              |
+| HU-M03     | Exploración de restaurantes                              | M               | 16        | X            |              |              |              |
+| HU-M04     | Reserva de mesa                                          | L               | 24        |              | X            |              |              |
+| HU-M05     | Reseña del restaurante                                   | S               | 12        |              | X            |              |              |
+| HU-M06     | Ver fotos del restaurante                                | S               | 10        | X            |              |              |              |
+| HU-M07     | Confirmación de reserva                                  | M               | 14        |              | X            |              |              |
+| HU-M08     | Calificación con estrellas                               | M               | 12        |              | X            |              |              |
+| HU-M09     | Guardar restaurantes favoritos                           | M               | 16        |              |              | X            |              |
+| HU-M10     | Cancelar/modificar reserva                               | M               | 16        |              |              | X            |              |
+| HU-M11     | Ver horarios disponibles                                 | M               | 14        |              |              | X            |              |
+| HU-M12     | Ver reseñas de otros usuarios                            | M               | 12        |              |              | X            |              |
+| HU-M13     | Ver tipos de cocina                                      | S               | 10        |              |              |              | X            |
+| HU-M14     | Notificaciones de eventos u ofertas                      | M               | 14        |              |              |              | X            |
+| HU-M15     | Recomendaciones personalizadas (básicas)                 | M               | 18        |              |              |              | X            |
+
+
+
 
 ##  Backlog
 
