@@ -13,7 +13,7 @@ Nuestra aplicación móvil revoluciona la manera en que los clientes reservan en
 ## ⭐ Características principales
 
 ### 👥 Para los usuarios:
-- 🔍 Explora una amplia variedad de restaurantes y negocios afiliados.
+- 🔍 Explora una amplia variedad de restaurantes
 - 📸 Visualiza fotos reales de los espacios antes de reservar.
 - 📅 Reserva mesas de forma rápida y sencilla.
 - ✍️ Comparte opiniones y reseñas sobre tus experiencias.
@@ -21,7 +21,7 @@ Nuestra aplicación móvil revoluciona la manera en que los clientes reservan en
 ### 🍽️ Para los dueños de restaurantes:
 - 📝 Gestiona el perfil del restaurante desde una interfaz intuitiva.
 - 🖼️ Añade o actualiza imágenes atractivas del negocio.
-- ✏️ Modifica la descripción y detalles del establecimiento para destacarte.
+- ✏️ Modifica la descripción y detalles del establecimiento.
 
 ### 🛡️ Para los administradores:
 - 👀 Supervisa todos los perfiles y actividades para mantener la calidad del servicio.
