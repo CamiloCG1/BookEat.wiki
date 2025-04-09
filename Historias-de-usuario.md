@@ -1,4 +1,4 @@
-# 📱 Historias de Usuario - Aplicación Móvil de Reservas de Restaurantes
+# 📱 Historias de Usuario - Aplicación Móvil Reservas
 
 | Código   | Nombre                                 | Descripción                                                                                                                                              | Responsable   |
 |----------|----------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
