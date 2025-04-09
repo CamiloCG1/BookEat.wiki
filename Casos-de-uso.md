@@ -1,9 +1,0 @@
-| Código | Nombre del Caso de Uso | Descripción | Actores | Precondiciones | Flujo Principal |
-| :---         |     :---      |          :--- |          :--- |          :--- |          :--- |
-| CU-001  | Registro de clientes     | Permitir a los usuarios crear una cuenta en la aplicación.    | Cliente | No tener cuenta registrada. | 1. El usuario ingresa sus datos. → 2. La app valida la información. → 3. Se confirma el registro. |
-| CU-002  | Inicio de sesión    | Permitir a los usuarios autenticarse en la app.    | Cliente, Dueño, Administrador | Contar con una cuenta registrada. | 1. Usuario ingresa credenciales. → 2. La app verifica la cuenta. → 3. Se concede acceso. |
-| CU-003  | Explorar restaurantes    | Permitir a los clientes buscar y visualizar negocios.    | Cliente | Estar autenticado en la app. | 1. Usuario accede a la lista de restaurantes. → 2. Explora fotos y descripciones. |
-| CU-004  | Realizar reserva    | Permitir a los clientes reservar mesa en un restaurante.    | Cliente | Estar autenticado y haber explorado opciones. | 1. Usuario elige un restaurante. → 2. Selecciona fecha y hora. → 3. Confirma la reserva. |
-| CU-005  | Calificar y comentar   | Permitir a los clientes opinar sobre su experiencia.    | Cliente | Haber realizado una reserva. | 1. Usuario accede a su historial. → 2. Selecciona un restaurante visitado. → 3. Agrega calificación y comentario. |
-| CU-006  | Gestión de perfil de restaurante   | Permitir a los dueños modificar información e imágenes de su negocio.    | Dueño de restaurante | Contar con un perfil de negocio registrado. | 1. Dueño accede a su perfil. → 2. Edita la descripción e imágenes. → 3. Guarda los cambios. |
-| CU-007  | Moderación de contenido   | Permitir al administrador gestionar perfiles y opiniones.    | Administrador | Tener acceso de administrador. | 1. Administrador accede al panel. → 2. Revisa perfiles y comentarios. → 3. Aprueba o elimina contenido inapropiado. |
