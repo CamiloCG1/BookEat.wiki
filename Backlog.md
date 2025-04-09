@@ -14,6 +14,12 @@
 |        | **Total estimado**                                       | **24 horas**             |
 
 
+
+##  Backlog
+
+
+
+
 | **Código** | **Historia de Usuario**                                                                                                                                  | **PHU**  | **Plataforma**       | **Desarrollador**   |
 |------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|----------|----------------------|---------------------|
 | HU-001     | Como cliente, quiero registrarme en la aplicación para poder realizar reservas.                                                                        | M         | Móvil/Front-End      | Camilo Cuellar          |
