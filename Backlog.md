@@ -4,18 +4,6 @@
 |------------|----------------------------------------------------------------------------------------------------------------------------------|--------|---------------------|----------------------|
 | HU-006     | Como cliente, quiero reservar una mesa desde la app seleccionando fecha, hora y número de personas, para asegurar mi lugar.                                                | L      | Móvil/Front-End     | Camilo Cuellar       |
 
-## 🛠️ Actividades
-
-| **ID** | **Descripción**                                         | **Estimación de horas** |
-|--------|----------------------------------------------------------|--------------------------|
-| 1      | Desarrollo de las interfaces de reserva (UI)             | 5                        |
-| 2      | Exponer endpoints correspondientes en el backend         | 3                        |
-| 3      | Desarrollo de lógica de gestión de reservas              | 7                        |
-| 4      | Implementación de la base de datos      | 4                        |
-| 5      | Pruebas unitarias y de integración                       | 5                        |
-|        | **Total estimado**                                       | **24 horas**             |
-
-
 # Backlog MVP
 
 | **ID**     | **Título**                                              | **Complejidad** | **Horas** | **Sprint 1** | **Sprint 2** | **Sprint 3** | **Sprint 4** |
