@@ -26,7 +26,7 @@
 | HU      | Desarrollador     | ¿Qué hice?                                                             | ¿Qué voy a hacer?                                                            | ¿Qué impedimentos tengo?                                |
 |---------|-------------------|------------------------------------------------------------------------|------------------------------------------------------------------------------|----------------------------------------------------------|
 | HU-M01  | Stiven Baquero  | Se implementó el formulario de registro de usuario en la app móvil.   | Pruebas de funcionalidad         |  Pruebas de funcionalidad   |
-| HU-M02  | Camilo Cuellar      |  Pruebas de funcionalidad   |
+| HU-M02  | Camilo Cuellar      |  Pruebas de funcionalidad   |!
 | HU-M03  | Stiven Baquero   | Se implementó el componente de listado de restaurantes.               |  Pruebas de funcionalidad            |  Pruebas de funcionalidad   |
 
 ---
