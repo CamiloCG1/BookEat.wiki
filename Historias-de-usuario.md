@@ -4,7 +4,7 @@
 |----------|------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|--------------------|
 | HU-M01   | Registro de usuario          | Como cliente, quiero registrarme desde la app móvil proporcionando mis datos personales, para poder realizar reservas de manera rápida y segura.| Desarrollador      |
 | HU-M02   | Inicio de sesión             | Como cliente, quiero iniciar sesión en la aplicación móvil con mis credenciales para acceder a mi perfil y gestionar mis reservas.              | Desarrollador      |
-| HU-M03   | Exploración de restaurantes  | Como cliente, quiero explorar desde la app los restaurantes disponibles con filtros por tipo de comida, calificación y ubicación.               | UX / Desarrollador |
+| HU-M03   | Obtención de restaurantes  | Como cliente, quiero explorar desde la app los restaurantes disponibles con filtros por tipo de comida, calificación y ubicación.               | UX / Desarrollador |
 | HU-M04   | Visualización de imágenes    | Como cliente, quiero ver fotos del restaurante y de sus platos en la app para tener una mejor idea del ambiente antes de reservar.              | Desarrollador      |
 | HU-M05   | Reserva de mesa              | Como cliente, quiero reservar una mesa desde la app seleccionando fecha, hora y número de personas, para asegurar mi lugar.                     | Desarrollador      |
 | HU-M06   | Confirmación de reserva      | Como cliente, quiero recibir confirmación de mi reserva en la app para estar seguro de que fue procesada correctamente.                         | Desarrollador      |
