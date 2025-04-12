@@ -10,7 +10,7 @@
 |------------|----------------------------------------------------------|-----------------|-----------|--------------|--------------|--------------|--------------|
 | HU-M01     | Registro de usuario                                      | M               | 15        | X            |              |              |              |
 | HU-M02     | Inicio de sesión                                         | S               | 10        | X            |              |              |              |
-| HU-M03     | Exploración de restaurantes                              | M               | 16        | X            |              |              |              |
+| HU-M03     | Obtención de restaurantes                              | M               | 16        | X            |              |              |              |
 | HU-M04     | Reserva de mesa                                          | L               | 24        |              | X            |              |              |
 | HU-M05     | Reseña del restaurante                                   | S               | 12        |              | X            |              |              |
 | HU-M06     | Ver fotos del restaurante                                | S               | 10        | X            |              |              |              |
