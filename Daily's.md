@@ -25,9 +25,9 @@
 
 | HU      | Desarrollador     | ¿Qué hice?                                                             | ¿Qué voy a hacer?                                                            | ¿Qué impedimentos tengo?                                |
 |---------|-------------------|------------------------------------------------------------------------|------------------------------------------------------------------------------|----------------------------------------------------------|
-| HU-M01  | Stiven Baquero  | Se implementó el formulario de registro de usuario en la app móvil.   | Validar los datos ingresados y conectarlo con el endpoint de backend.        | Falta definir el flujo de errores por parte del backend. |
-| HU-M02  | Camilo Cuellar      | Se diseñó la pantalla de inicio de sesión.                            | Desarrollar la lógica de autenticación y persistencia de sesión.             | Pendiente definir método de autenticación: JWT o tokens. |
-| HU-M03  | Stiven Baquero   | Se implementó el componente de listado de restaurantes.               | Conectar el componente con el servicio de exploración y filtros.             | Aún no se definen completamente los filtros de búsqueda. |
+| HU-M01  | Stiven Baquero  | Se implementó el formulario de registro de usuario en la app móvil.   | Pruebas de funcionalidad         | Falta definir el flujo de errores por parte del backend. |
+| HU-M02  | Camilo Cuellar      | Se diseñó la pantalla de inicio de sesión.                            | Pruebas de funcionalidad             | Pendiente definir método de autenticación: JWT o tokens. |
+| HU-M03  | Stiven Baquero   | Se implementó el componente de listado de restaurantes.               |  Pruebas de funcionalidad            | Aún no se definen completamente los filtros de búsqueda. |
 
 ---
 # 📝 Daily 3 - Fecha: 09-04-2025 
