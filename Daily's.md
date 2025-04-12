@@ -1,4 +1,4 @@
-# 📝 Daily 1 - Fecha: 07-04-2025 
+# 📝 Daily 1 - Fecha: 02-04-2025 
 
 ## Asistentes:
 - ✅ Stiven Baquero - Scrum Master  
@@ -14,7 +14,7 @@
 
 ---
 
-# 📝 Daily 2 - Fecha: 09-04-2025 
+# 📝 Daily 2 - Fecha: 07-04-2025 
 
 
 ## Asistentes:
