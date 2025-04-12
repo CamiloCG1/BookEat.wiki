@@ -2,7 +2,7 @@
 | :---         |     :---      |     :---      |          :--- |          :--- |          :--- |
 | Registro de clientes   | RQ-001     | Aplicación Móvil | Permitir a los clientes registrarse con su correo y contraseña    | Desarrollador | Cliente |
 | Inicio de sesión     | RQ-002       | Aplicación Móvil | Autenticación de usuarios registrados para acceder a la aplicación.      | Desarrollador | Cliente, Dueño, Administrador |
-| Exploración de negocios     | RQ-003     | Aplicación Móvil | Mostrar lista de restaurantes con imágenes y descripciones     | Diseñador UX, Desarrollador | Cliente |
+| Obtención de restaurantes     | RQ-003     | Aplicación Móvil | Mostrar lista de restaurantes con imágenes y descripciones     | Diseñador UX, Desarrollador | Cliente |
 | Reserva de mesa   | RQ-004   | Aplicación Móvil | Permitir a los clientes seleccionar un restaurante y reservar mesa.   | Desarrollador | Cliente|
 | Calificación y opiniones   | RQ-005   | Aplicación Móvil | Los clientes pueden calificar y dejar reseñas sobre su experiencia.   | Desarrollador | Cliente|
 | Gestión de perfil de negocio   | RQ-006   | Aplicación Móvil | Permitir a los dueños modificar información e imágenes de su negocio.   | Desarrollador | Dueño de restaurante|
