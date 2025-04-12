@@ -7,6 +7,13 @@ Nuestra aplicación móvil revoluciona la manera en que los clientes reservan en
 <p align="center"><em>Descubre, reserva y disfruta con solo unos pocos clics. Haz que cada salida sea una experiencia única.</em></p>
 
 ---
+## Repositorios:
+
+Wiki: https://github.com/CamiloCG1/BookEat/wiki
+
+Repositorio Backend: https://github.com/CamiloCG1/book-eat-backend
+
+---
 
 ##  Características principales
 
