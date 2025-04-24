@@ -57,6 +57,6 @@
 
 | HU      | Desarrollador     | ¿Qué hice?                                                                 | ¿Qué voy a hacer?                                                            | ¿Qué impedimentos tengo?                                 |
 |---------|-------------------|----------------------------------------------------------------------------|------------------------------------------------------------------------------|-----------------------------------------------------------|
-| HU-M04  | Camilo Cuellar      | Se definieron los estados y validaciones de la reserva de mesa.         | Implementar la lógica de reserva con control de disponibilidad.              | Pendiente conexión con el backend para validar cupos.     |
-| HU-M05  | Stiven Baquero  | Se creó la interfaz para dejar reseñas tras la reserva.                 | Integrar las reseñas con el historial de reservas y vista de perfil.         | Aún no se definen los campos obligatorios de la reseña.   |
-| HU-M07  | Camilo Cuellar      | Se creó el servicio que genera confirmaciones automáticas tras reserva. | Conectar la lógica al flujo completo de reserva.                            | Necesita validación del contenido del mensaje con el PO.  |
+| HU-M04  | Camilo Cuellar      | Se definieron los estados y validaciones de la reserva de mesa.         | Implementar la lógica de reserva con control de disponibilidad.              | Se logra realizar reserva     |
+| HU-M05  | Stiven Baquero  | Se creó la interfaz para dejar reseñas tras la reserva.                 | Integrar las reseñas con el historial de reservas y vista de perfil.         | Se definieron los campos   |
+| HU-M07  | Camilo Cuellar      | Se creó el servicio que genera confirmaciones automáticas tras reserva. | Conectar la lógica al flujo completo de reserva.                            | error en el mensaje de envio estamos en validacion  |
