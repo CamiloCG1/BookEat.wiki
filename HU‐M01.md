@@ -2,7 +2,7 @@
 |---------------------|------------|
 | **Nombre**          | Registro de usuario |
 | **Descripción**     | Como cliente, quiero registrarme en la aplicación proporcionando mis datos personales (nombre, correo, contraseña, teléfono y dirección), para crear una cuenta y realizar reservas de manera rápida y segura. |
-| **Criterios de aceptación** | * El campo Nombre no debe estar vacío<br>* El campo Correo debe ser válido y único<br>* El campo Contraseña debe cumplir con requisitos mínimos de seguridad<br>* El campo Teléfono debe tener el formato adecuado<br>* El campo Dirección no debe estar vacío<br>* Al registrarse, el usuario debe recibir un correo de confirmación<br>* En caso de error, se debe mostrar un mensaje informándolo |
+En caso de error, se debe mostrar un mensaje informándolo |
 | **Mockups**         | [Incluir enlace a mockups] |
 | **Autor**           | stiven 👍  |
 | **Revisión: Registro de usuario** | **Criterio** | **Comentario** | **Realizado por** | **Solucionado** |
