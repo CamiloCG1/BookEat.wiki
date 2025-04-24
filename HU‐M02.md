@@ -4,7 +4,7 @@
 | **Descripción**     | Como cliente, quiero iniciar sesión en la aplicación móvil con mis credenciales (correo y contraseña) para acceder a mi perfil y gestionar mis reservas. |
 | **Criterios de aceptación** | * El campo Correo debe ser válido.<br>* El campo Contraseña debe ser correcto.<br>* En caso de que los datos sean incorrectos, el sistema debe mostrar un mensaje de error claro.<br>* El usuario debe ser redirigido a su perfil tras un inicio de sesión exitoso.<br>* El sistema debe permitir cerrar sesión correctamente. |
 | **Mockups**         | [Incluir enlace a mockups] |
-| **Autor**           | @Giselle |
+| **Autor**           | stiven 👍  |
 | **Revisión: Inicio de sesión** | **Criterio** | **Comentario** | **Realizado por** | **Solucionado** |
 |---------------------|-------------|---------------|-------------------|----------------|
 | **Completo**        | La historia cubre todos los aspectos necesarios para permitir a los usuarios iniciar sesión: validación de correo, validación de contraseña, y manejo de errores. | @Giselle | Sí/No |
