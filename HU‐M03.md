@@ -4,7 +4,7 @@
 | **Descripción**     | Como cliente, quiero explorar desde la app los restaurantes disponibles con filtros por tipo de comida, calificación y ubicación, para poder elegir el mejor lugar para hacer mi reserva. |
 | **Criterios de aceptación** | * El sistema debe mostrar una lista de restaurantes disponibles.<br>* El usuario debe poder filtrar por tipo de comida, calificación y ubicación.<br>* Los filtros deben ser aplicables simultáneamente.<br>* La lista debe actualizarse dinámicamente al aplicar los filtros.<br>* El sistema debe mostrar la información básica del restaurante (nombre, tipo de comida, calificación, ubicación). |
 | **Mockups**         | [Incluir enlace a mockups] |
-| **Autor**           | @Giselle |
+| **Autor**           | stiven 👍  |
 | **Revisión: Obtención de restaurantes** | **Criterio** | **Comentario** | **Realizado por** | **Solucionado** |
 |---------------------|-------------|---------------|-------------------|----------------|
 | **Completo**        | La historia cubre todos los aspectos necesarios para obtener y filtrar restaurantes: visualización, filtros funcionales y resultados claros. | @Giselle | Sí/No |
