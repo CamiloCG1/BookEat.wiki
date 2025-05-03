@@ -75,3 +75,19 @@
 |---------|-------------------|----------------------------------------------------------------------------|------------------------------------------------------------------------------|-----------------------------------------------------------|
 | HU-001-2-3  | Camilo Cuellar      | Se creo el repositorio de book-eat-frontend. Y se cargaron las historias necesarias para front         | Pantallas para la integración del backend.              | Ninguno     |
 | HU-004-5  | Stiven Baquero  | Inicio de backend para registro de reseñas y fotos del restaurante.                 | Finalizar desarrollo de backend para las HUs 004 y 005.         | Error en las pruebas de almacenamiento de imágenes   |
+
+---
+# 📝 Daily - Fecha: 02-05-2025 
+
+
+## Asistentes:
+- ✅ Stiven Baquero - Scrum Master
+- ✅ Camilo Cuellar - Product Owner
+- ⬜ Stiven Baquero - Develop  
+- ⬜ Camilo Cuellar - Develop
+- ✅ Vinni - Auditor  
+
+| HU      | Desarrollador     | ¿Qué hice?                                                                 | ¿Qué voy a hacer?                                                            | ¿Qué impedimentos tengo?                                 |
+|---------|-------------------|----------------------------------------------------------------------------|------------------------------------------------------------------------------|-----------------------------------------------------------|
+| HU-001-2-3  | Camilo Cuellar      | Se creo el repositorio de book-eat-frontend. Y se cargaron las historias necesarias para front         | Pantallas para la integración del backend.              | Ninguno     |
+| HU-004-5  | Stiven Baquero  | Inicio de backend para registro de reseñas y fotos del restaurante.                 | Finalizar desarrollo de backend para las HUs 004 y 005.         | Error en las pruebas de almacenamiento de imágenes   |
