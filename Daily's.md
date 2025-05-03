@@ -73,8 +73,8 @@
 
 | HU      | Desarrollador     | ¿Qué hice?                                                                 | ¿Qué voy a hacer?                                                            | ¿Qué impedimentos tengo?                                 |
 |---------|-------------------|----------------------------------------------------------------------------|------------------------------------------------------------------------------|-----------------------------------------------------------|
-| HU-001-2-3  | Camilo Cuellar      | Se creo el repositorio de book-eat-frontend. Y se cargaron las historias necesarias para front         | Pantallas para la integración del backend.              | Ninguno     |
-| HU-004-5  | Stiven Baquero  | Inicio de backend para registro de reseñas y fotos del restaurante.                 | Finalizar desarrollo de backend para las HUs 004 y 005.         | Error en las pruebas de almacenamiento de imágenes   |
+| HU-001-002-003  | Camilo Cuellar      | Se creo el repositorio de book-eat-frontend. Y se cargaron las historias necesarias para front         | Pantallas para la integración del backend.              | Ninguno     |
+| HU-004-005  | Stiven Baquero  | Inicio de backend para registro de reseñas y reservas.                 | Finalizar desarrollo de backend para las HUs 004 y 005.         | Ninguno   |
 
 ---
 # 📝 Daily - Fecha: 02-05-2025 
@@ -85,9 +85,10 @@
 - ✅ Camilo Cuellar - Product Owner
 - ⬜ Stiven Baquero - Develop  
 - ⬜ Camilo Cuellar - Develop
-- ✅ Vinni - Auditor  
+- ✅ Vinni - Asesor  
 
 | HU      | Desarrollador     | ¿Qué hice?                                                                 | ¿Qué voy a hacer?                                                            | ¿Qué impedimentos tengo?                                 |
 |---------|-------------------|----------------------------------------------------------------------------|------------------------------------------------------------------------------|-----------------------------------------------------------|
-| HU-001-2-3  | Camilo Cuellar      | Se creo el repositorio de book-eat-frontend. Y se cargaron las historias necesarias para front         | Pantallas para la integración del backend.              | Ninguno     |
-| HU-004-5  | Stiven Baquero  | Inicio de backend para registro de reseñas y fotos del restaurante.                 | Finalizar desarrollo de backend para las HUs 004 y 005.         | Error en las pruebas de almacenamiento de imágenes   |
+| HU-001-002-003  | Camilo Cuellar      | Conexión con el backend para integrar las HU-001-002-003.              | Inicio de las pantallas para las HU 004-005     | Ninguno     |
+| HU-006-007  | Stiven Baquero  | Finalizar desarrollo de backend para las HUs 004 y 005. | Inicio de backend para el almacenamiento de fotos del restaurante. | Error en las pruebas de almacenamiento de imágenes   |
+| All  | Vinni  |  |    |
