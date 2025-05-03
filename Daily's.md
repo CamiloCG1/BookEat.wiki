@@ -89,6 +89,6 @@
 
 | HU      | Desarrollador     | ¿Qué hice?                                                                 | ¿Qué voy a hacer?                                                            | ¿Qué impedimentos tengo?                                 |
 |---------|-------------------|----------------------------------------------------------------------------|------------------------------------------------------------------------------|-----------------------------------------------------------|
-| HU-001-002-003  | Camilo Cuellar      | Conexión con el backend para integrar las HU-001-002-003.              | Inicio de las pantallas para las HU 004-005     | Ninguno     |
-| HU-006-007  | Stiven Baquero  | Finalizar desarrollo de backend para las HUs 004 y 005. | Inicio de backend para el almacenamiento de fotos del restaurante. | Error en las pruebas de almacenamiento de imágenes   |
+| HU-001-002-003  | Camilo Cuellar      | Conexión con el backend para integrar las HU-001-002-003.              | Inicio de las pantallas para las HU 004 y desarrollo completo de la HU 007     | Ninguno     |
+| HU-004-005-006  | Stiven Baquero  | Finalizar desarrollo de backend para las HUs 004 y 005. | Inicio de backend/frontend para el almacenamiento de fotos del restaurante (HU006). | Error en las pruebas de almacenamiento de imágenes   |
 | All  | Vinni  |  |    |
