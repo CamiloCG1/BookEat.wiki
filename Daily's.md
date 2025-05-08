@@ -8,7 +8,7 @@
 | HU      | Desarrollador     | ¿Qué hice?                                                                 | ¿Qué voy a hacer?                                                            | ¿Qué impedimentos tengo?                                 |
 |---------|-------------------|----------------------------------------------------------------------------|------------------------------------------------------------------------------|-----------------------------------------------------------|
 | HU-004-007  | Camilo Cuellar      | Front-End de la HU-004.              | Continuar con el desarrollo de la HU 007     | Ninguno     |
-| HU-006  | Stiven Baquero  | . | . |    |
+| HU-006  | Stiven Baquero  | HUs 004 e inicio de la HU 006 | Desarrollo del frontend almacenamiento de fotos |  Calidad del from y pruebas del botón hu HU-M09 modificación de reserva|
 ---
 # 📝 Daily - Fecha: 02-05-2025 
 ## Asistentes:
