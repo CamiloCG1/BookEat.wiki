@@ -8,9 +8,9 @@
 
 | **ID**     | **Título**                                              | **Complejidad** | **Horas** | **Sprint 1** | **Sprint 2** | **Sprint 3** | **Sprint 4** |
 |------------|----------------------------------------------------------|-----------------|-----------|--------------|--------------|--------------|--------------|
-| [HU-M01](https://github.com/CamiloCG1/book-eat-backend/pull/4)     | Registro de usuario                                      | M               | 15        | X            |              |              |              |
-| [HU-M02](https://github.com/CamiloCG1/book-eat-backend/pull/5)     | Inicio de sesión                                         | S               | 10        | X            |              |              |              |
-| [HU-M03](https://github.com/CamiloCG1/book-eat-backend/pull/6)     | Obtención de restaurantes                              | M               | 16        | X            |              |              |              |
+| HU-M01     | Registro de usuario                                      | M               | 15        | X            |              |              |              |
+| HU-M02     | Inicio de sesión                                         | S               | 10        | X            |              |              |              |
+| HU-M03     | Obtención de restaurantes                              | M               | 16        | X            |              |              |              |
 | HU-M04     | Reserva de mesa                                          | L               | 24        |              | X            |              |              |
 | HU-M05     | Reseña del restaurante                                   | S               | 12        |              | X            |              |              |
 | HU-M06     | Ver fotos del restaurante                                | S               | 10        | X            |              |              |              |
