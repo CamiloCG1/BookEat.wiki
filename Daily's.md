@@ -8,7 +8,7 @@
 | HU      | Desarrollador     | ¿Qué hice?                                                                 | ¿Qué voy a hacer?                                                            | ¿Qué impedimentos tengo?                                 |
 |---------|-------------------|----------------------------------------------------------------------------|------------------------------------------------------------------------------|-----------------------------------------------------------|
 | HU-004-005-HU009  | Camilo Cuellar      | Front-End para consumir el backend de reseñas. Se completó back-end y front-end para la HU004 para la reserva de mesas | Guardar restaurantes como favoritos | Ninguno     |
-| HU-  | Stiven Baquero  |  |  |  |
+| HU-006  | Stiven Baquero  | HUs 004 e inicio de la HU 006 | Desarrollo del frontend almacenamiento de fotos |  Validación del backend,cuando se sube la imagen generar error  hu HU-M09 modificación de reserva|
 ---
 # 📝 Daily - Fecha: 07-05-2025 
 ## Asistentes:
