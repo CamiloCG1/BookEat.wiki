@@ -2,8 +2,10 @@
 |---------------------|------------|
 | **Nombre**          | Inicio de sesión |
 | **Descripción**     | Como cliente, quiero iniciar sesión en la aplicación móvil con mis credenciales (correo y contraseña) para acceder a mi perfil y gestionar mis reservas. |
+|**Pull Request Back-End**| https://github.com/CamiloCG1/book-eat-backend/pull/5 |
+|**Pull Request Front-End**| https://github.com/CamiloCG1/book-eat-frontend/pull/6 |
 | **Criterios de aceptación** | * El campo Correo debe ser válido.<br>* El campo Contraseña debe ser correcto.<br>* En caso de que los datos sean incorrectos, el sistema debe mostrar un mensaje de error claro.<br>* El usuario debe ser redirigido a su perfil tras un inicio de sesión exitoso.<br>* El sistema debe permitir cerrar sesión correctamente. |
-| **Mockups**         | [Incluir enlace a mockups] |
+| **Mockups**         | <img width="506" alt="image" src="https://github.com/user-attachments/assets/306920ba-e669-4e64-b2ec-ad1a79817bcb" /><img width="506" alt="image" src="https://github.com/user-attachments/assets/f90f9284-65df-4e6d-8af4-7285cabe1301" /> |
 | **Autor**           | stiven 👍  |
 | **Revisión: Inicio de sesión** | **Criterio** | **Comentario** | **Realizado por** | **Solucionado** |
 |---------------------|-------------|---------------|-------------------|----------------|
