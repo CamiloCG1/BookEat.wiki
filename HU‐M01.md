@@ -1,8 +1,9 @@
 | **Identificador**   | **HU-M01** |
 |---------------------|------------|
 | **Nombre**          | Registro de usuario |
-| **Descripción**     | Como cliente, quiero registrarme en la aplicación proporcionando mis datos personales (nombre, correo, contraseña, teléfono y dirección), para crear una cuenta y realizar reservas de manera rápida y segura. |
-En caso de error, se debe mostrar un mensaje informándolo |
+| **Descripción**     | Como cliente, quiero registrarme en la aplicación proporcionando mis datos personales (nombre, correo, contraseña, teléfono y dirección), para crear una cuenta y realizar reservas de manera rápida y segura. 
+|**Pull Request Back-End**| https://github.com/CamiloCG1/book-eat-backend/pull/4 |
+|**Pull Request Front-End**| https://github.com/CamiloCG1/book-eat-frontend/pull/4 |
 | **Mockups**         | [Incluir enlace a mockups] |
 | **Autor**           | stiven 👍  |
 | **Revisión: Registro de usuario** | **Criterio** | **Comentario** | **Realizado por** | **Solucionado** |
