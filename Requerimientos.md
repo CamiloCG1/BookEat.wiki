@@ -8,7 +8,7 @@
 | Gestión de perfil de negocio   | RQ-006   | Aplicación Móvil | Permitir a los dueños modificar información e imágenes de su negocio.   | Desarrollador | Dueño de restaurante|
 | Moderación de contenido   | RQ-007   | Aplicación Móvil | El administrador puede revisar y gestionar perfiles y opiniones.  | Administrador | Administrador|
 | Notificaciones  | RQ-008   | Aplicación Móvil | Alertar a los clientes sobre reservas y a los dueños sobre nuevas reseñas. | Desarrollador | Cliente, Dueño|
-| Panel de administración  | RQ-009   | Aplicación Móvil | Herramienta para el administrador donde puede visualizar estadísticas y gestionar usuarios. | Desarrollador | Administrador|
+| Panel de administración  | RQ-009   | Aplicación Móvil |  Administrador donde puede visualizar estadísticas por cliente o restaurante | Desarrollador | Administrador|
 | Integración de mapas  | RQ-010   | Aplicación Móvil | Mostrar la ubicación exacta de los restaurantes en un mapa interactivo. | Desarrollador | Cliente|
 | Exploración de Restaurantes  | RQ-011   | Aplicación Web | Los usuarios pueden buscar y explorar diferentes restaurantes en la plataforma, viendo información básica, como nombre, dirección, tipo de cocina, valoraciones, y fotos. | Cliente | Cliente|
 | Visualización de Imágenes  | RQ-012   | Aplicación Web | Los usuarios pueden visualizar fotos del restaurante, que incluyen imágenes del local, platos, ambiente, etc. | Cliente | Cliente|
