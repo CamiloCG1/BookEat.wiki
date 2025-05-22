@@ -17,6 +17,6 @@
 
 ***
 
-* [Backlog Sprint 1](https://github.com/acastiblancoo/BookEat/wiki/Sprint 1)
+* [Backlog Sprint 1](https://github.com/acastiblancoo/BookEat/wiki/Sprint1)
 
 ***
