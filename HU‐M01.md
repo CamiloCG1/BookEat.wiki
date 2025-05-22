@@ -1,7 +1,7 @@
 | **Identificador**   | **HU-M01** |
 |---------------------|------------|
 | **Nombre**          | Registro de usuario |
-| **Descripción**     | Como cliente, quiero registrarme desde la app móvil proporcionando mi nombre, correo electrónico y contraseña, para crear una cuenta que me permita realizar reservas y recibir notificaciones. 
+| **Descripción**     | Como cliente, quiero registrarme desde la app móvil proporcionando mi nombre, correo electrónico y contraseña, para crear una cuenta que me permita realizar reservas de restaurantes. 
 |**Pull Request Back-End**| https://github.com/CamiloCG1/book-eat-backend/pull/4 |
 |**Pull Request Front-End**| https://github.com/CamiloCG1/book-eat-frontend/pull/4 |
 | **Criterios de aceptación** | * El nombre debe ser obligatorio <br>* El formato del correo debe ser correcto .<br>* El correo debe ser obligatorio.<br>* Si digita la contraseña por seguridad debe ser remplazada por *<br> * La contraseña es obligatoria |
