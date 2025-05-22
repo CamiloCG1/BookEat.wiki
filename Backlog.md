@@ -50,3 +50,20 @@
 | HU-M018    | Como dueño, quiero ver y gestionar las reservas que han hecho los clientes (confirmar, modificar, cancelar) desde la app, para organizar eficientemente mi salón.                                        | M       | Backend              | Stiven Baquero      |
 | HU-M019    | Como dueño, quiero recibir notificaciones en tiempo real cuando un cliente haga una reserva o deje una reseña, para mantenerme informado de la actividad de mi negocio.                                 | M       | Backend              | Stiven Baquero      |
 | HU-M020    | Como usuario, quiero que la app móvil esté optimizada y responsiva en cualquier tamaño de pantalla, para disfrutar de una experiencia fluida sin importar el dispositivo.                                | S       | Móvil / Front-End    | Camilo Cuellar      |
+
+
+
+## Actividades para HU-M04: Reserva de mesa
+
+A continuación se detallan las actividades necesarias para completar la historia de usuario **HU-M04: Reserva de mesa**.
+
+| **ID** | **Descripción**                                                         | **Horas** |
+|--------|-------------------------------------------------------------------------|-----------|
+| 1      | Diseño de la interfaz de usuario para el flujo de reserva               | 12        |
+| 2      | Consumo de la API de disponibilidad y creación de reservas              | 8         |
+| 3      | Implementación de la lógica de validación de fecha, hora y capacidad    | 6         |
+| 4      | Desarrollo de los servicios back-end para gestionar la reserva          | 5         |
+| 5      | Manejo de errores y mensajes de feedback al usuario                     | 4         |
+| 6      | Diseño responsivo y pruebas de usabilidad en diferentes dispositivos    | 4         |
+| 7      | Pruebas unitarias e integración end-to-end                              | 6         |
+| **Total de horas** |                                                                 | **45**    |
