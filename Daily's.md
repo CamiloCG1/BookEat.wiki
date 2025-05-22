@@ -1,3 +1,15 @@
+# 📝 Daily - Fecha: 21-05-2025 
+## Asistentes:
+- ✅ Stiven Baquero - Scrum Master
+- ✅ Camilo Cuellar - Product Owner
+- ⬜ Stiven Baquero - Develop  
+- ⬜ Camilo Cuellar - Develop
+
+| HU      | Desarrollador     | ¿Qué hice?                                                                 | ¿Qué voy a hacer?                                                            | ¿Qué impedimentos tengo?                                 |
+|---------|-------------------|----------------------------------------------------------------------------|------------------------------------------------------------------------------|-----------------------------------------------------------|
+| HU-009-HU010-HU012  | Camilo Cuellar      | Estuve desarrollando la de guardar restaurantes como favoritos y visualizarlos en el front-end. Adicionalmente, se completo la historia de horarios disponibles y visualizar reseñas de los restaurantes | Voy a cargar el back-end en Render | Ninguno     |
+| HU006-HU011  | Stiven Baquero  | Se finalizo la historia para visualizar imágenes del restaurante, y se inicio la historia para modificar o cancelar una reserva | Complementar la HU011 para modificar o cancelar reserva |  Ninguno |
+---
 # 📝 Daily - Fecha: 14-05-2025 
 ## Asistentes:
 - ✅ Stiven Baquero - Scrum Master
