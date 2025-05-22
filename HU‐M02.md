@@ -1,7 +1,7 @@
 | **Identificador**   | **HU-M02** |
 |---------------------|------------|
 | **Nombre**          | Inicio de sesión |
-| **Descripción**     | Como cliente, quiero iniciar sesión en la aplicación móvil con mis credenciales (correo y contraseña) para acceder a mi perfil y gestionar mis reservas. |
+| **Descripción**     |Como usuario, quiero iniciar sesión en la app móvil ingresando mi correo y contraseña , para acceder a mi perfil y funcionalidades según mi rol. |
 |**Pull Request Back-End**| https://github.com/CamiloCG1/book-eat-backend/pull/5 |
 |**Pull Request Front-End**| https://github.com/CamiloCG1/book-eat-frontend/pull/6 |
 | **Criterios de aceptación** | * El campo Correo debe ser válido.<br>* El campo Contraseña debe ser correcto.<br>* En caso de que los datos sean incorrectos, el sistema debe mostrar un mensaje de error claro.<br>* El usuario debe ser redirigido a su perfil tras un inicio de sesión exitoso.<br>* El sistema debe permitir cerrar sesión correctamente. |
