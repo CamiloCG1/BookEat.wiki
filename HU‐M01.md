@@ -9,7 +9,7 @@
 | **Autor**           | stiven 👍  |
 | **Revisión: Registro de usuario** | **Criterio** | **Comentario** | **Realizado por** | **Solucionado** |
 |---------------------|-------------|---------------|-------------------|----------------|
-| **Completo**        | La historia de usuario cubre todos los aspectos necesarios para realizar el registro de un nuevo usuario: nombre, correo, contraseña, teléfono y dirección, así como la confirmación por correo. | camilo cuellar | Sí/No |
+| **Completo**        | La historia de usuario cubre todos los aspectos necesarios para realizar el registro de un nuevo usuario: nombre, correo, contraseña. | camilo cuellar | Sí/No |
 | **Consistente**     | Los campos y las validaciones propuestas son coherentes con las necesidades del sistema y con los procesos de autenticación estándar. | @usuario | Sí/No |
 | **Negociable**      | Se pueden discutir detalles adicionales, como la longitud mínima de la contraseña o si se incluirán verificaciones adicionales de la dirección. | @usuario | Sí/No |
 | **Valiosa**         | La historia es esencial para permitir el acceso de usuarios al sistema, lo cual es crítico para cualquier aplicación que requiera una autenticación. | @usuario | Sí/No |
