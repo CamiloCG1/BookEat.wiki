@@ -1,23 +1,29 @@
 
 
-# Backlog MVP
+# 📊 Backlog MVP – Aplicación Móvil BookEat
 
-| **ID**     | **Título**                                              | **Complejidad** | **Horas** | **Sprint 1** | **Sprint 2** | **Sprint 3** | **Sprint 4** |
-|------------|----------------------------------------------------------|-----------------|-----------|--------------|--------------|--------------|--------------|
-| [HU-M01](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M01)     | Registro de usuario                                      | M               | 15        | X            |              |              |              |
-| [HU-M02](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M02)     | Inicio de sesión                                         | S               | 10        | X            |              |              |              |
-| [HU-M03](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M03)     | Obtención de restaurantes                              | M               | 16        | X            |              |              |              |
-| [HU-M04](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M04)     | Reserva de mesa                                          | L               | 24        |              | X            |              |              |
-| [HU-M05](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M05)     | Reseña del restaurante                                   | S               | 12        |              | X            |              |              |
-| [HU-M06](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M06)     | Ver fotos del restaurante                                | S               | 10        | X            |              |              |              |
-| [HU-M07](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M07)     | Confirmación de reserva                                  | M               | 14        |              | X            |              |              |
-| [HU-M08](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M08)     | Calificación con estrellas                               | M               | 12        |              | X            |              |              |
-| [HU-M09](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M09)     | Guardar restaurantes favoritos                           | M               | 16        |              |              | X            |              |
-| [HU-M10](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M010)     | Cancelar/modificar reserva                               | M               | 16        |              |              | X            |              |
-| [HU-M11](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M011)     | Ver horarios disponibles                                 | M               | 14        |              |              | X            |              |
-| [HU-M12](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M012)     | Ver reseñas de otros usuarios                            | M               | 12        |              |              | X            |              |
-| [HU-M13](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M013)     | Ver tipos de cocina                                      | S               | 10        |              |              |              | X            |
-| [HU-M14](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M014)     | Notificaciones de eventos u ofertas                      | M               | 14        |              |              |              | X            |
+| **ID**                                                                                      | **Título**                               | **Complejidad** | **Horas** | **Sprint 1** | **Sprint 2** | **Sprint 3** | **Sprint 4** |
+|---------------------------------------------------------------------------------------------|------------------------------------------|-----------------|-----------|-------------:|-------------:|-------------:|-------------:|
+| [HU-M01](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M01)                          | Registro de usuario                     | M               | 15        | X            |              |              |              |
+| [HU-M02](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M02)                          | Inicio de sesión                        | S               | 10        | X            |              |              |              |
+| [HU-M03](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M03)                          | Obtención de restaurantes               | M               | 16        | X            |              |              |              |
+| [HU-M04](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M04)                          | Reserva de mesa                         | L               | 24        |              | X            |              |              |
+| [HU-M05](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M05)                          | Reseña del restaurante                  | S               | 12        |              | X            |              |              |
+| [HU-M06](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M06)                          | Ver fotos del restaurante               | S               | 10        | X            |              |              |              |
+| [HU-M07](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M07)                          | Confirmación de reserva                 | M               | 14        |              | X            |              |              |
+| [HU-M08](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M08)                          | Calificación con estrellas              | M               | 12        |              | X            |              |              |
+| [HU-M09](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M09)                          | Guardar restaurantes favoritos          | M               | 16        |              |              | X            |              |
+| [HU-M10](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M010)                         | Cancelar/modificar reserva              | M               | 16        |              |              | X            |              |
+| [HU-M11](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M011)                         | Ver horarios disponibles                | M               | 14        |              |              | X            |              |
+| [HU-M12](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M012)                         | Ver reseñas de otros usuarios           | M               | 12        |              |              | X            |              |
+| [HU-M13](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M013)                         | Ver tipos de cocina                     | S               | 10        |              |              |              | X            |
+| [HU-M14](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M014)                         | Notificaciones de eventos y ofertas     | M               | 14        |              |              |              | X            |
+| [HU-M15](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M015)                         | Moderación de contenido                 | L               | 20        |              |              |              |              |
+| [HU-M16](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M016)                         | Panel del administrador                 | L               | 20        |              |              |              |              |
+| [HU-M17](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M017)                         | Ver ubicación en mapa                   | S               | 10        |              |              |              |              |
+| [HU-M18](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M018)                         | Gestión de reservas (dueño)             | M               | 15        |              |              |              |              |
+| [HU-M19](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M019)                         | Notificaciones para dueños               | M               | 15        |              |              |              |              |
+| [HU-M20](https://github.com/CamiloCG1/BookEat/wiki/HU%E2%80%90M020)                         | Interfaz móvil responsiva               | S               | 10        |              |              |              |              |
 
 
 
