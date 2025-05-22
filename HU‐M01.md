@@ -4,7 +4,7 @@
 | **Descripción**     | Como cliente, quiero registrarme en la aplicación proporcionando mis datos personales (nombre, correo, contraseña, teléfono y dirección), para crear una cuenta y realizar reservas de manera rápida y segura. 
 |**Pull Request Back-End**| https://github.com/CamiloCG1/book-eat-backend/pull/4 |
 |**Pull Request Front-End**| https://github.com/CamiloCG1/book-eat-frontend/pull/4 |
-| **Criterios de aceptación** | * El nombre debe ser obligatorio <br>* El formato del correo debe ser correcto .<br>* El correo debe ser obligatorio.<br>* Si digita la contraseña por seguridad debe ser remplazada por *<br>* La contraseña es obligatoria |
+| **Criterios de aceptación** | * El nombre debe ser obligatorio <br>* El formato del correo debe ser correcto .<br>* El correo debe ser obligatorio.<br>* Si digita la contraseña por seguridad debe ser remplazada por *<br> *La contraseña es obligatoria |
 | **Mockups**         | <img width="497" alt="image" src="https://github.com/user-attachments/assets/78eb5f95-a5a5-4b5a-a26e-a8962cd81c9d" /><img width="497" alt="image" src="https://github.com/user-attachments/assets/8591c4ee-d84d-4229-a65f-b27b3fed065a" /><img width="497" alt="image" src="https://github.com/user-attachments/assets/0e0b9c33-9e21-4187-aef5-60adb8c875a1" />|
 | **Autor**           | stiven 👍  |
 | **Revisión: Registro de usuario** | **Criterio** | **Comentario** | **Realizado por** | **Solucionado** |
