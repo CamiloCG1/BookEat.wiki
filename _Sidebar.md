@@ -16,8 +16,7 @@
 * [Daily's](https://github.com/acastiblancoo/BookEat/wiki/Daily's)
 
 ***
-***
 
-* [[Backlog Sprint 1]()
+* [Backlog Sprint 1]()
 
 ***
