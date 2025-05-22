@@ -1,4 +1,4 @@
-| **Identificador**   | **HU-M05** |
+| **Identificador**   | **HU-M04** |
 |---------------------|------------|
 | **Nombre**          | Reserva de mesa |
 | **Descripción**     | Como cliente, quiero reservar una mesa desde la app seleccionando fecha, hora y número de personas, para asegurar mi lugar. |
