@@ -1,8 +1,4 @@
-## 🎯 Historia de Usuario Pivote: HU-004
 
-| **Código** | **Historia de Usuario**                                                                                                         | **PHU** | **Plataforma**      | **Desarrollador**   |
-|------------|----------------------------------------------------------------------------------------------------------------------------------|--------|---------------------|----------------------|
-| HU-006     | Como cliente, quiero reservar una mesa desde la app seleccionando fecha, hora y número de personas, para asegurar mi lugar.                                                | L      | Móvil/Front-End     | Camilo Cuellar       |
 
 # Backlog MVP
 
@@ -52,6 +48,12 @@
 | HU-M020    | Como usuario, quiero que la app móvil esté optimizada y responsiva en cualquier tamaño de pantalla, para disfrutar de una experiencia fluida sin importar el dispositivo.                                | S       | Móvil / Front-End    | Camilo Cuellar      |
 
 
+
+## 🎯 Historia de Usuario Pivote: HU-004
+
+| **Código** | **Historia de Usuario**                                                                                                         | **PHU** | **Plataforma**      | **Desarrollador**   |
+|------------|----------------------------------------------------------------------------------------------------------------------------------|--------|---------------------|----------------------|
+| HU-006     | Como cliente, quiero reservar una mesa desde la app seleccionando fecha, hora y número de personas, para asegurar mi lugar.                                                | L      | Móvil/Front-End     | Camilo Cuellar       |
 
 ## Actividades para HU-M04: Reserva de mesa
 
