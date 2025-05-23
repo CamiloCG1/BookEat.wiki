@@ -1,6 +1,6 @@
-| **Identificador**   | **HU-M07** |
+| **Identificador**   | **HU-M08** |
 |---------------------|------------|
-| **Nombre**          | Calificación del servicio |
+| **Nombre**          | Calificación con estrellas |
 | **Descripción**     | Como cliente, quiero calificar el restaurante con estrellas y dejar una reseña para ayudar a otros usuarios. |
 |**Pull Request Back-End**| https://github.com/CamiloCG1/book-eat-backend/pull/22 |
 |**Pull Request Front-End**| https://github.com/CamiloCG1/book-eat-frontend/pull/13 |
