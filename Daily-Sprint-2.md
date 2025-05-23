@@ -1,0 +1,37 @@
+# 📝 Daily - Fecha: 02-05-2025 
+## Asistentes:
+- ✅ Stiven Baquero - Scrum Master
+- ✅ Camilo Cuellar - Product Owner
+- ⬜ Stiven Baquero - Develop  
+- ⬜ Camilo Cuellar - Develop
+- ✅ Vinni - Asesor  
+
+| HU      | Desarrollador     | ¿Qué hice?                                                                 | ¿Qué voy a hacer?                                                            | ¿Qué impedimentos tengo?                                 |
+|---------|-------------------|----------------------------------------------------------------------------|------------------------------------------------------------------------------|-----------------------------------------------------------|
+| HU-001-002-003  | Camilo Cuellar      | Conexión con el backend para integrar las HU-001-002-003.              | Inicio de las pantallas para las HU 004 y desarrollo completo de la HU 007     | Ninguno     |
+| HU-004-005-006  | Stiven Baquero  | Finalizar desarrollo de backend para las HUs 004 e inicio de la HU 006. | Inicio de backend/frontend para el almacenamiento de fotos del restaurante (HU006). | Error en las pruebas de almacenamiento de imágenes   |
+---
+# 📝 Daily - Fecha: 21-04-2025 
+## Asistentes:
+- ✅ Stiven Baquero - Scrum Master
+- ✅ Camilo Cuellar - Product Owner
+- ⬜ Stiven Baquero - Develop  
+- ⬜ Camilo Cuellar - Develop  
+
+| HU      | Desarrollador     | ¿Qué hice?                                                                 | ¿Qué voy a hacer?                                                            | ¿Qué impedimentos tengo?                                 |
+|---------|-------------------|----------------------------------------------------------------------------|------------------------------------------------------------------------------|-----------------------------------------------------------|
+| HU-001-002-003  | Camilo Cuellar      | Se creo el repositorio de book-eat-frontend. Y se cargaron las historias necesarias para front         | Pantallas para la integración del backend.              | Ninguno     |
+| HU-004-005  | Stiven Baquero  | Inicio de backend para registro de reseñas y reservas.                 | Finalizar desarrollo de backend para las HUs 004 y 005.         | Ninguno   |
+---
+# 📝 Daily - Fecha: 11-04-2025 
+## Asistentes:
+- ✅ Stiven Baquero - Scrum Master  
+- ✅ Camilo Cuellar - Product Owner  
+- ⬜ Stiven Baquero - Develop  
+- ⬜ Camilo Cuellar - Develop  
+
+| HU      | Desarrollador     | ¿Qué hice?                                                                 | ¿Qué voy a hacer?                                                            | ¿Qué impedimentos tengo?                                 |
+|---------|-------------------|----------------------------------------------------------------------------|------------------------------------------------------------------------------|-----------------------------------------------------------|
+| HU-M04  | Camilo Cuellar      | Se definieron los estados y validaciones de la reserva de mesa.         | Implementar la lógica de reserva con control de disponibilidad.              | Se logra realizar reserva     |
+| HU-M05  | Stiven Baquero  | Se creó la interfaz para dejar reseñas tras la reserva.                 | Integrar las reseñas con el historial de reservas y vista de perfil.         | Se definieron los campos   |
+| HU-M07  | Camilo Cuellar      | Se creó el servicio que genera confirmaciones automáticas tras reserva. | Conectar la lógica al flujo completo de reserva.                            | error en el mensaje de envio estamos en validacion  |
