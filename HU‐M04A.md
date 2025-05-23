@@ -1,6 +1,6 @@
 | **Identificador**   | **HU-M04** |
 |---------------------|------------|
-| **Nombre**          | Visualización de imágenes |
+| **Nombre**          | Ver fotos del restaurante |
 | **Descripción**     | Como cliente, quiero ver fotos del restaurante y de sus platos en la app para tener una mejor idea del ambiente antes de reservar. |
 |**Pull Request Back-End**| TBD |
 |**Pull Request Front-End**| TBD |
