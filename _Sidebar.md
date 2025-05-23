@@ -17,6 +17,6 @@
 
 * [Daily's](https://github.com/acastiblancoo/BookEat/wiki/Daily's)
   * [Daily's Sprint 1](https://github.com/acastiblancoo/BookEat/wiki/Daily-Sprint-1)
-  * [Daily's Sprint 2](https://github.com/acastiblancoo/BookEat/wiki/Daily-Sprint-1)
-  * [Daily's Sprint 3](https://github.com/acastiblancoo/BookEat/wiki/Daily-Sprint-1)
+  * [Daily's Sprint 2](https://github.com/acastiblancoo/BookEat/wiki/Daily-Sprint-2)
+  * [Daily's Sprint 3](https://github.com/acastiblancoo/BookEat/wiki/Daily-Sprint-3)
 ***
