@@ -2,8 +2,8 @@
 |---------------------|------------|
 | **Nombre**          | Ver reseñas de otros clientes |
 | **Descripción**     | Como cliente, quiero leer las valoraciones y opiniones de otros usuarios que han visitado el restaurante, para conocer sus experiencias y tener referencias antes de hacer una reserva. |
-|**Pull Request Back-End**| TBD |
+|**Pull Request Back-End**| https://github.com/CamiloCG1/book-eat-frontend/pull/13 |
 |**Pull Request Front-End**| TBD |
 | **Criterios de aceptación** |  |
-| **Mockups**         | |
+| **Mockups**         | <img width="757" alt="image" src="https://github.com/user-attachments/assets/e00a263b-ec5c-4cdb-bdff-5369d319055c" />|
 | **Autor**           | Camilo Cuellar 👍  |
