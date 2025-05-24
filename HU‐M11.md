@@ -3,7 +3,7 @@
 | **Nombre**          | Ver horarios disponibles |
 | **Descripción**     | Como cliente, quiero consultar los horarios disponibles para reservas en un restaurante, para elegir la mejor opción según mi disponibilidad. |
 | **Pull Request Back-End** | https://github.com/CamiloCG1/book-eat-backend/pull/29 |
-| **Pull Request Front-End** | TBD |
+| **Pull Request Front-End** | https://github.com/CamiloCG1/book-eat-frontend/pull/18 |
 | **Criterios de aceptación** | * Acceso a los horarios disponibles desde el perfil del restaurante<br> * Visualización de horarios organizados por fecha y turno (mañana, tarde, noche)<br> * Los horarios mostrados deben corresponder a la disponibilidad real del restaurante<br> * Actualización dinámica al cambiar la fecha seleccionada<br> * Manejo de estado "sin disponibilidad" con mensaje claro<br>* Selección de un horario válido para continuar con la reserva |
-| **Mockups**         | |
+| **Mockups**         | **1. Ver horarios disponibles cuando se crea una reserva**<br><img width="501" src="https://github.com/user-attachments/assets/14b9e1a3-f759-4568-bad6-f40523084310" /><br><br>**2. Ocupar reserva a las 16:00 y verificar que ya no se encuentre disponible**<br><img width="501" src="https://github.com/user-attachments/assets/e7f3d381-fabb-4590-8ce3-6883e166bab4" /><br><img width="501" src="https://github.com/user-attachments/assets/7e460ad5-b352-412f-b3b8-509ec9d210d3" /><br><br>**3. Consultar un día sin disponibilidad en ningún horario**<br><img width="501" src="https://github.com/user-attachments/assets/dd3e0409-ea57-4153-9e80-6998437ba7e6" />|
 | **Autor**           | Camilo Cuellar 👍 |
