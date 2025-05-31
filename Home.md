@@ -11,7 +11,9 @@ Nuestra aplicación móvil revoluciona la manera en que los clientes reservan en
 
 Wiki: https://github.com/CamiloCG1/BookEat/wiki
 
-Repositorio Backend: https://github.com/CamiloCG1/book-eat-backend
+Repositorio Back-End: https://github.com/CamiloCG1/book-eat-backend
+
+Repositorio Front-End: https://github.com/CamiloCG1/book-eat-frontend
 
 ---
 
